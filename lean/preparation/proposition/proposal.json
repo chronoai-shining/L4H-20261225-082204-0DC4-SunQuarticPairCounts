@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a,b,c,d nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a,b,c,d",
+      "id": "order",
+      "lean_fragment": "let (a, b, c, d) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a^4 + b^2 + (c^4 + d^2)/25",
+      "id": "identity",
+      "lean_fragment": "25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "size",
+      "lean_fragment": "ts.Nodup ∧ ts.length = v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "complete",
+      "lean_fragment": "t ∈ ts ↔ sunQuarticPair n t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "offset",
+      "lean_fragment": "∀ i : Fin data.length, sunExact i.val (data.get i)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1,4,6,4,3,5,4,1,1,4,8,7,2,4,6,2,4,12,13,6,7,9,4,1,2,11,19,11,2,10,10,",
+      "id": "early",
+      "lean_fragment": "1,4,6,4,3,5,4,1,1,4,8,7,2,4,6,2,4,12,13,6,7,9,4,1,2,11,19,11,2,10,10,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2,6,12,12,9,11,9,8,4,3,16,18,7,1,13,10,1,4,7,17,15,11,11,10,2,4,12,",
+      "id": "middle",
+      "lean_fragment": "2,6,12,12,9,11,9,8,4,3,16,18,7,1,13,10,1,4,7,17,15,11,11,10,2,4,12,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "11,9,4,13,12,5,3,15,25,10,10,12,8,3,4,9,17,17,4,14,16,3,5,20,20,14,13,12,14,4,3,12,30,22,3,12,13,4,4,16,24,20,11",
+      "id": "late",
+      "lean_fragment": "11,9,4,13,12,5,3,15,25,10,10,12,8,3,4,9,17,17,4,14,16,3,5,20,20,14,13,12,14,4,3,12,30,22,3,12,13,4,4,16,24,20,11",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-3c7f87537659ceba342d17655e70fa98fbba0046",
+  "reading": {
+    "en": {
+      "contribution": "The table gives precise multiplicities for the first inputs, including those with several representations.",
+      "credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+      "motivation": "The same exponents appear twice, but the denominator distinguishes their positions.",
+      "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nFor $0\\le n\\le100$ the counts in order are as follows.\n\n$(r(0),\\ldots,r(9))=(1,4,6,4,3,5,4,1,1,4)$  \n$(r(10),\\ldots,r(19))=(8,7,2,4,6,2,4,12,13,6)$  \n$(r(20),\\ldots,r(29))=(7,9,4,1,2,11,19,11,2,10)$  \n$(r(30),\\ldots,r(39))=(10,2,6,12,12,9,11,9,8,4)$  \n$(r(40),\\ldots,r(49))=(3,16,18,7,1,13,10,1,4,7)$  \n$(r(50),\\ldots,r(59))=(17,15,11,11,10,2,4,12,11,9)$  \n$(r(60),\\ldots,r(69))=(4,13,12,5,3,15,25,10,10,12)$  \n$(r(70),\\ldots,r(79))=(8,3,4,9,17,17,4,14,16,3)$  \n$(r(80),\\ldots,r(89))=(5,20,20,14,13,12,14,4,3,12)$  \n$(r(90),\\ldots,r(99))=(30,22,3,12,13,4,4,16,24,20)$  \n$r(100)=11$",
+      "title": "Sun’s counts for two fourth powers and two squares"
+    },
+    "zh": {
+      "contribution": "数表给出最初各个整数的准确表示数，其中不少整数有多种表示。",
+      "credit": "孙智伟给出数表并提出两个问题。JeremyDevs 写出计数的形式定义，eltociear 分列两个断言。kimihiro64 给出了关于缩放的论证，Smaran Reddy Damugatla 报告了有限范围的存在性检验。",
+      "motivation": "相同的幂次重复出现，分母使它们所在的位置不能随意交换。",
+      "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\n当 $0\\le n\\le100$ 时，计数按下标递增依次为\n\n$(r(0),\\ldots,r(9))=(1,4,6,4,3,5,4,1,1,4)$  \n$(r(10),\\ldots,r(19))=(8,7,2,4,6,2,4,12,13,6)$  \n$(r(20),\\ldots,r(29))=(7,9,4,1,2,11,19,11,2,10)$  \n$(r(30),\\ldots,r(39))=(10,2,6,12,12,9,11,9,8,4)$  \n$(r(40),\\ldots,r(49))=(3,16,18,7,1,13,10,1,4,7)$  \n$(r(50),\\ldots,r(59))=(17,15,11,11,10,2,4,12,11,9)$  \n$(r(60),\\ldots,r(69))=(4,13,12,5,3,15,25,10,10,12)$  \n$(r(70),\\ldots,r(79))=(8,3,4,9,17,17,4,14,16,3)$  \n$(r(80),\\ldots,r(89))=(5,20,20,14,13,12,14,4,3,12)$  \n$(r(90),\\ldots,r(99))=(30,22,3,12,13,4,4,16,24,20)$  \n$r(100)=11$",
+      "title": "两个四次幂与两个平方的表示数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-082204-0DC4-SunQuarticPairCounts",
+  "review_scope": {
+    "boundary_cases": "The initial index is zero and the final index is one hundred.",
+    "correspondence": {
+      "conclusion": "The number of admissible tuples equals each displayed entry.",
+      "correspondence": "Multiply both sides by twenty-five to avoid rounded division and enforce exact divisibility. The count is denoted by a different letter to avoid conflict with the first coordinate. List membership is equivalent to admissibility. No tuple is repeated and the length gives the count. The list position is the input itself.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "The first one hundred and one nonnegative integers.",
+      "reviewer": "site-review-V5obSF3M9P2eVFmmC3nK31F_wpoIA3VKg1F5C2UiU7w",
+      "scope": "The initial index is zero and the final index is one hundred.",
+      "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nFor $0\\le n\\le100$ the counts in order are as follows.\n\n$(r(0),\\ldots,r(9))=(1,4,6,4,3,5,4,1,1,4)$  \n$(r(10),\\ldots,r(19))=(8,7,2,4,6,2,4,12,13,6)$  \n$(r(20),\\ldots,r(29))=(7,9,4,1,2,11,19,11,2,10)$  \n$(r(30),\\ldots,r(39))=(10,2,6,12,12,9,11,9,8,4)$  \n$(r(40),\\ldots,r(49))=(3,16,18,7,1,13,10,1,4,7)$  \n$(r(50),\\ldots,r(59))=(17,15,11,11,10,2,4,12,11,9)$  \n$(r(60),\\ldots,r(69))=(4,13,12,5,3,15,25,10,10,12)$  \n$(r(70),\\ldots,r(79))=(8,3,4,9,17,17,4,14,16,3)$  \n$(r(80),\\ldots,r(89))=(5,20,20,14,13,12,14,4,3,12)$  \n$(r(90),\\ldots,r(99))=(30,22,3,12,13,4,4,16,24,20)$  \n$r(100)=11$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "The tuple of four zeros is the only representation at input zero. For input one the tuple with first coordinate one and all others zero is an example.",
+    "preparer": "site-publication-3c7f87537659ceba342d17655e70fa98fbba0046",
+    "reviewer": "site-review-V5obSF3M9P2eVFmmC3nK31F_wpoIA3VKg1F5C2UiU7w",
+    "source_sha256": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c",
+    "target_digest": "10b8bb33b95e376564d293f9954891024cd2d0d1ca4da2300d7f9ada233ae69c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines two through five, counts at indices zero through one hundred. The offset is on line twenty-three.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+    "revision": "3c7f87537659ceba342d17655e70fa98fbba0046",
+    "sha256": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c"
+  },
+  "source_digest": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c",
+  "sources": {
+    "README.md": {
+      "sha256": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunQuarticPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (a, b, c, d) := t\n  25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2\n\ndef sunExact (n v : Nat) : Prop :=\n  ∃ ts : List (Nat × Nat × Nat × Nat), ts.Nodup ∧ ts.length = v ∧\n    ∀ t : Nat × Nat × Nat × Nat, t ∈ ts ↔ sunQuarticPair n t\n\ndef wishpool_target_prop : Prop :=\n  let data : List Nat :=\n    [1,4,6,4,3,5,4,1,1,4,8,7,2,4,6,2,4,12,13,6,7,9,4,1,2,11,19,11,2,10,10,\n     2,6,12,12,9,11,9,8,4,3,16,18,7,1,13,10,1,4,7,17,15,11,11,10,2,4,12,\n     11,9,4,13,12,5,3,15,25,10,10,12,8,3,4,9,17,17,4,14,16,3,5,20,20,14,13,12,14,4,3,12,30,22,3,12,13,4,4,16,24,20,11]\n  ∀ i : Fin data.length, sunExact i.val (data.get i)\n",
+    "state": "preparing",
+    "target_digest": "10b8bb33b95e376564d293f9954891024cd2d0d1ca4da2300d7f9ada233ae69c"
+  },
+  "target_id": "proposition"
+}
