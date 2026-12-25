@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero input allows the tuple in which every coordinate is zero.",
+      "clause": "domain",
+      "conclusion": "The target includes every admissible ordered tuple in the source domain.",
+      "definitions": "The ordered product assigns one coordinate to each of the four named variables.",
+      "dependencies": "A product of four natural-number types gives precisely the requested domain.",
+      "hypotheses": "Every coordinate is required to be a nonnegative integer, without a positive lower bound.",
+      "nonvacuity": "At input eight a representation has first and third coordinates both zero.",
+      "quantifiers": "Every tuple has four natural coordinates, including all allowed zero values.",
+      "scope_and_credit": "Line five sets the domain and the example at line thirteen confirms its zero boundary.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple is invariant under permutations, unlike the examples with unequal coordinates.",
+      "clause": "order",
+      "conclusion": "The target makes no identification between coordinate permutations or sign choices.",
+      "definitions": "The tuple pattern assigns the two fourth powers to positions one and three.",
+      "dependencies": "The product decomposition assigns a fixed role to each of the four natural components.",
+      "hypotheses": "The two square terms occur in positions two and four with their own coefficients.",
+      "nonvacuity": "At seven the proposed tuple has second coordinate two and fourth coordinate seven.",
+      "quantifiers": "Every witness is read in the four-coordinate order of the original expression.",
+      "scope_and_credit": "Line five specifies the role of each variable and line fourteen supplies a nontrivial example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input zero every term must vanish, so all four coordinates must vanish.",
+      "clause": "identity",
+      "conclusion": "The cleared equality forces divisibility of the last numerator by twenty-five and is equivalent to exact division.",
+      "definitions": "The equality multiplies the whole rational expression by twenty-five.",
+      "dependencies": "Multiplying or dividing by the nonzero denominator preserves equality in the rational numbers.",
+      "hypotheses": "The two unscaled terms are multiplied by twenty-five, while the other two are added directly.",
+      "nonvacuity": "For input seven, the first two terms give five and the last numerator is fifty.",
+      "quantifiers": "The candidate relation applies to every natural input and ordered quadruple.",
+      "scope_and_credit": "Line five gives the source expression and the outside definition explicitly requires divisibility.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero there is just one tuple, while the input one has four representations.",
+      "clause": "size",
+      "conclusion": "The finite target asks for exact multiplicities instead of a single successful representation.",
+      "definitions": "The length of a duplicate-free list counts its distinct ordered tuples.",
+      "dependencies": "The membership equivalence and absence of duplicates identify list length with the set cardinality.",
+      "hypotheses": "The list must have the proposed length and its membership must satisfy the separate completeness condition.",
+      "nonvacuity": "Independent enumeration gives the required cardinalities including the initial one and four.",
+      "quantifiers": "At each of the one hundred and one table inputs the target fixes the number of distinct witnesses.",
+      "scope_and_credit": "The number of ways in line five and the printed values on lines two through four supply these counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero tuple at zero is included, and every tuple with any positive coordinate is excluded there.",
+      "clause": "complete",
+      "conclusion": "The membership condition and the length condition together give the exact count.",
+      "definitions": "Membership is equivalent to satisfying the cleared equality in the definition.",
+      "dependencies": "Each coordinate is bounded by the total contribution, making the full representation set finite.",
+      "hypotheses": "No tuple may be omitted, and no invalid witness may be added to the list.",
+      "nonvacuity": "The independent complete enumeration at seven returned exactly the tuple in line fourteen.",
+      "quantifiers": "At every table input the membership comparison ranges over all ordered natural quadruples.",
+      "scope_and_credit": "The membership condition implements the number of ways given by line five, without weakening it to existence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Raw index zero is tested and the last raw index one hundred is also included.",
+      "clause": "offset",
+      "conclusion": "The target connects all listed counts to their correct source inputs without shifting by one.",
+      "definitions": "The raw index itself is the source input and selects the count at the identical list position.",
+      "dependencies": "The list length and the finite index type guarantee that every lookup is in range.",
+      "hypotheses": "The three ordered blocks concatenate to a list of one hundred and one counts.",
+      "nonvacuity": "The first listed count is one and the last listed count is eleven.",
+      "quantifiers": "The finite index type ranges from zero through one hundred, including both endpoints.",
+      "scope_and_credit": "Line twenty-three specifies zero offset and the first example on line thirteen agrees.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The row starts at zero with one and ends at thirty with ten.",
+      "clause": "early",
+      "conclusion": "Each position has its exact prescribed count at the corresponding input.",
+      "definitions": "The first source row supplies the first thirty-one entries of the target list.",
+      "dependencies": "The zero-offset indexing applies directly to the complete list beginning with this block.",
+      "hypotheses": "The comparison retains all repetitions of the numerical counts at separate positions.",
+      "nonvacuity": "The independent exhaustive enumeration found four, six and four at the next three positions.",
+      "quantifiers": "This segment covers inputs zero through thirty in ascending order.",
+      "scope_and_credit": "Line two supplies the exact first block and is linked to the counting definition on line five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first value of this block is two and the last is twelve.",
+      "clause": "middle",
+      "conclusion": "All twenty-seven values are checked separately against exact tuple counts.",
+      "definitions": "The second source row is appended after the initial thirty-one counts.",
+      "dependencies": "The finite index into the complete list gives the same value at each corresponding source position.",
+      "hypotheses": "The boundary between rows does not restart the indexing of the counting function.",
+      "nonvacuity": "The singleton counts at forty-four and forty-seven agree with the worked source examples.",
+      "quantifiers": "The second contiguous segment covers inputs thirty-one through fifty-seven.",
+      "scope_and_credit": "Line three supplies this entire segment, including the two separate singleton entries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The segment starts with eleven at fifty-eight and ends with eleven at one hundred.",
+      "clause": "late",
+      "conclusion": "Every listed count in the last segment is attached to its own integer input.",
+      "definitions": "The third source row is the final forty-three entries of the target list.",
+      "dependencies": "The sum of the three block lengths equals one hundred and one, which is the finite target length.",
+      "hypotheses": "The last segment ends at the printed cutoff rather than at the end of the attached table.",
+      "nonvacuity": "The independent replay confirms the final three counts of twenty-four, twenty and eleven.",
+      "quantifiers": "The last contiguous segment covers inputs fifty-eight through one hundred.",
+      "scope_and_credit": "Line four gives the final anchored data and line twenty-three fixes the zero offset.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "94126fa6b53ec09ae5b42fcf837a9820862fc501191d4555e87a1166ba4324c4",
+  "repository": "lean4human/L4H-20261225-082204-0DC4-SunQuarticPairCounts",
+  "reviewer_operation": "site-review-V5obSF3M9P2eVFmmC3nK31F_wpoIA3VKg1F5C2UiU7w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers all four coordinate roles, the exact cleared equation, duplicate-free and exhaustive witness lists and the zero offset. It checks each of the three consecutive data blocks against the original and the independent calculation through input one hundred.",
+  "source_digest": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c",
+  "target_id": "proposition"
+}
