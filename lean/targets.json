@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-082204-0DC4-SunQuarticPairCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "10b8bb33b95e376564d293f9954891024cd2d0d1ca4da2300d7f9ada233ae69c",
+      "source": {
+        "revision": "3c7f87537659ceba342d17655e70fa98fbba0046",
+        "path": "README.md",
+        "sha256": "b0815cfe85f700e688012ab9dd02f3e5390bb7c900e573eea5799cb76eae032c",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines two through five, counts at indices zero through one hundred. The offset is on line twenty-three.",
+        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nFor $0\\le n\\le100$ the counts in order are as follows.\n\n$(r(0),\\ldots,r(9))=(1,4,6,4,3,5,4,1,1,4)$  \n$(r(10),\\ldots,r(19))=(8,7,2,4,6,2,4,12,13,6)$  \n$(r(20),\\ldots,r(29))=(7,9,4,1,2,11,19,11,2,10)$  \n$(r(30),\\ldots,r(39))=(10,2,6,12,12,9,11,9,8,4)$  \n$(r(40),\\ldots,r(49))=(3,16,18,7,1,13,10,1,4,7)$  \n$(r(50),\\ldots,r(59))=(17,15,11,11,10,2,4,12,11,9)$  \n$(r(60),\\ldots,r(69))=(4,13,12,5,3,15,25,10,10,12)$  \n$(r(70),\\ldots,r(79))=(8,3,4,9,17,17,4,14,16,3)$  \n$(r(80),\\ldots,r(89))=(5,20,20,14,13,12,14,4,3,12)$  \n$(r(90),\\ldots,r(99))=(30,22,3,12,13,4,4,16,24,20)$  \n$r(100)=11$",
+          "title": "Sun’s counts for two fourth powers and two squares",
+          "value": "The table gives precise multiplicities for the first inputs, including those with several representations."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\n当 $0\\le n\\le100$ 时，计数按下标递增依次为\n\n$(r(0),\\ldots,r(9))=(1,4,6,4,3,5,4,1,1,4)$  \n$(r(10),\\ldots,r(19))=(8,7,2,4,6,2,4,12,13,6)$  \n$(r(20),\\ldots,r(29))=(7,9,4,1,2,11,19,11,2,10)$  \n$(r(30),\\ldots,r(39))=(10,2,6,12,12,9,11,9,8,4)$  \n$(r(40),\\ldots,r(49))=(3,16,18,7,1,13,10,1,4,7)$  \n$(r(50),\\ldots,r(59))=(17,15,11,11,10,2,4,12,11,9)$  \n$(r(60),\\ldots,r(69))=(4,13,12,5,3,15,25,10,10,12)$  \n$(r(70),\\ldots,r(79))=(8,3,4,9,17,17,4,14,16,3)$  \n$(r(80),\\ldots,r(89))=(5,20,20,14,13,12,14,4,3,12)$  \n$(r(90),\\ldots,r(99))=(30,22,3,12,13,4,4,16,24,20)$  \n$r(100)=11$",
+          "title": "两个四次幂与两个平方的表示数",
+          "value": "数表给出最初各个整数的准确表示数，其中不少整数有多种表示。"
+        }
+      }
+    }
+  }
 }
